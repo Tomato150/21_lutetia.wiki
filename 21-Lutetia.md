@@ -1,4 +1,3 @@
-# 21 Lutetia
 ###### A space trading game
 
   Lutetia is a game based around intergalactic trade and manufacturing within an asteroid belt. In the distant future, economic leftists enforce strict restrictions on Earth and the colonies, preventing large monopolies and profit margins to be retained by one corporation. Due to this, many fled the harsh restrictions and set up shop within the asteroid belt between Mars and Jupiter. 
